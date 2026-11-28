@@ -1,0 +1,7 @@
+project OldSchool {
+    cxx_standard 14;
+
+    executable App {
+        source "src/main.cpp";
+    }
+}

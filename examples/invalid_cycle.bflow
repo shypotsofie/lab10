@@ -1,0 +1,13 @@
+project Cycle {
+    cxx_standard 20;
+
+    library A {
+        source "src/a.cpp";
+        depends B;
+    }
+
+    library B {
+        source "src/b.cpp";
+        depends A;
+    }
+}

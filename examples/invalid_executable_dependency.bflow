@@ -1,0 +1,12 @@
+project BadDependency {
+    cxx_standard 20;
+
+    executable Tool {
+        source "src/tool.cpp";
+    }
+
+    executable App {
+        source "src/main.cpp";
+        depends Tool;
+    }
+}

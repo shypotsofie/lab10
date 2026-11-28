@@ -1,0 +1,13 @@
+project Demo {
+    cxx_standard 20;
+
+    library MathLib {
+        source "src/math.cpp";
+        source "src/vector.cpp";
+    }
+
+    executable App {
+        source "src/main.cpp";
+        depends MathLib;
+    }
+}

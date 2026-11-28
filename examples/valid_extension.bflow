@@ -1,0 +1,15 @@
+project ExtendedDemo {
+    cxx_standard 23;
+
+    library MathLib {
+        source "src/math.cpp";
+        include_dir "include";
+        include_dir "third_party/fmt/include";
+    }
+
+    executable App {
+        source "src/main.cpp";
+        include_dir "app/include";
+        depends MathLib;
+    }
+}

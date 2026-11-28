@@ -1,0 +1,8 @@
+project BrokenSemantic {
+    cxx_standard 20;
+
+    executable App {
+        source "src/main.cpp";
+        depends MissingLib;
+    }
+}

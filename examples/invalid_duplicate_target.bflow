@@ -1,0 +1,11 @@
+project Duplicate {
+    cxx_standard 20;
+
+    library Core {
+        source "src/core.cpp";
+    }
+
+    executable Core {
+        source "src/main.cpp";
+    }
+}

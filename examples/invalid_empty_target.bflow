@@ -1,0 +1,6 @@
+project EmptyTarget {
+    cxx_standard 20;
+
+    executable App {
+    }
+}

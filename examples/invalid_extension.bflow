@@ -1,0 +1,8 @@
+project BrokenIncludeDir {
+    cxx_standard 20;
+
+    library MathLib {
+        source "src/math.cpp";
+        include_dir "";
+    }
+}

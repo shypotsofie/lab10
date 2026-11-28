@@ -1,0 +1,35 @@
+(* BuildFlow DSL Formal EBNF Grammar *)
+(* Synchronized with Lab 9 specification + include_dir extension *)
+
+program      = project ;
+
+project      = "project", IDENTIFIER, "{",
+               project_item*,
+               "}" ;
+
+project_item = setting | target ;
+
+setting      = "cxx_standard", INTEGER, ";" ;
+
+target       = library | executable ;
+
+library      = "library", IDENTIFIER, "{",
+               target_item*,
+               "}" ;
+
+executable   = "executable", IDENTIFIER, "{",
+               target_item*,
+               "}" ;
+
+target_item  = source | dependency | include_dir ;
+
+source       = "source", STRING, ";" ;
+
+dependency   = "depends", IDENTIFIER, ";" ;
+
+include_dir  = "include_dir", STRING, ";" ;
+
+(* Lexical rules *)
+IDENTIFIER   = ( letter | "_" ), { letter | digit | "_" } ;
+INTEGER      = digit, { digit } ;
+STRING       = '"', { string_char }, '"' ;
